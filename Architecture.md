@@ -1,0 +1,1 @@
+![Test Data Generation Architecture](https://github.com/dsietz/test-data-generation/blob/master/docs/img/test-data-generation-architecture.png)
