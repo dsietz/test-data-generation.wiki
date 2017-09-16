@@ -5,6 +5,7 @@ All configuration files are in YAML format.
 **__data-algorithm-creator__**
 <dl><dt>data-source</dt><dd>Define the how to retrieve the sample data that will be analyzed to create the algorithm. The supported data sources are:
 <ul>
+<li>delimited string</li>
 <li>file (csv)</li>
 <li>relational database (MySQL)</li>
 <li>RESTful endpoint (JSON)</li>
