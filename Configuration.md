@@ -17,6 +17,7 @@ All configuration files are in YAML format.
 | attribute | description |
 | --------- | ----------- |
 | delimiter | the character used to separate the values int eh concatenated string |
+| value     | the concatenated string of data values |
 
 > file
 
