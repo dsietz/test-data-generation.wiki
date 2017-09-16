@@ -12,6 +12,12 @@ All configuration files are in YAML format.
 </ul>
 </dd></dl>
 
+> delimited string
+
+| attribute | description |
+| --------- | ----------- |
+| delimiter | the character used to separate the values int eh concatenated string |
+
 > file
 
 | attribute | description |
